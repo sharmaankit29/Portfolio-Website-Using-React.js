@@ -73,7 +73,7 @@ export default function About() {
                                     <div className="text-2xl">💻</div>
                                     <div>
                                         <div className="text-xs sm:text-sm text-gray-300">LeetCode</div>
-                                        <div className="text-white font-semibold text-sm"><Counter end={200} duration={1400} suffix={"+"} /></div>
+                                        <div className="text-white font-semibold text-sm"><Counter end={400} duration={1400} suffix={"+"} /></div>
                                     </div>
                                 </div>
 
